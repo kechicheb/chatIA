@@ -1,0 +1,78 @@
+# ========================
+# FRONTEND (React + Vite)
+# ========================
+/frontend/node_modules
+/frontend/dist
+/frontend/dist-ssr
+
+# Frontend logs
+/frontend/logs
+/frontend/*.log
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+/frontend/pnpm-debug.log*
+/frontend/lerna-debug.log*
+
+# Frontend environment files
+/frontend/.env
+/frontend/.env.local
+/frontend/.env.*.local
+
+# Allow example env
+!/frontend/.env.example
+
+# Frontend editor files
+/frontend/.vscode/*
+!/frontend/.vscode/extensions.json
+/frontend/.idea
+/frontend/.DS_Store
+/frontend/*.suo
+/frontend/*.ntvs*
+/frontend/*.njsproj
+/frontend/*.sln
+/frontend/*.sw?
+
+
+# ========================
+# BACKEND (Laravel)
+# ========================
+/backend/vendor
+/backend/node_modules
+
+# Backend environment files
+/backend/.env
+/backend/.env.backup
+/backend/.env.production
+
+# Allow example env
+!/backend/.env.example
+
+# Laravel storage & cache
+/backend/public/build
+/backend/public/hot
+/backend/public/storage
+/backend/storage/*.key
+/backend/storage/pail
+
+# Backend logs
+/backend/*.log
+/backend/.phpunit.result.cache
+/backend/.phpunit.cache
+
+# Backend IDE files
+/backend/.fleet
+/backend/.idea
+/backend/.nova
+/backend/.vscode
+/backend/.zed
+/backend/auth.json
+/backend/Homestead.json
+/backend/Homestead.yaml
+
+
+# ========================
+# GENERAL (Windows / macOS)
+# ========================
+.DS_Store
+Thumbs.db
